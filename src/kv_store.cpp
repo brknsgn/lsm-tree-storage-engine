@@ -1,6 +1,6 @@
-#include "stratadb/kv_store.h"
+#include "lsm/kv_store.h"
 
-namespace stratadb {
+namespace lsm {
 
 void KVStore::put(const std::string& key, const std::string& value) {
   data_[key] = value;
@@ -20,4 +20,4 @@ void KVStore::remove(const std::string& key) {
 }
 
 
-}  // namespace stratadb
+}  // namespace lsm

@@ -1,4 +1,4 @@
-# StrataDB
+# LSM Tree Storage Engine
 
 An embedded key-value storage engine in C++20, built as a learning project.
 

@@ -4,7 +4,7 @@
 #include <optional>
 #include <string>
 
-namespace stratadb {
+namespace lsm {
 
 class KVStore {
  public:
@@ -22,4 +22,4 @@ class KVStore {
   std::map<std::string, std::string> data_;
 };
 
-}  // namespace stratadb
+}  // namespace lsm

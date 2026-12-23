@@ -1,8 +1,8 @@
-#include "stratadb/kv_store.h"
+#include "lsm/kv_store.h"
 
 #include <gtest/gtest.h>
 
-namespace stratadb {
+namespace lsm {
 namespace {
 
 TEST(KVStoreTest, ReturnsStoredValue) {
@@ -44,4 +44,4 @@ TEST(KVStoreTest, RemovingMissingKeyIsHarmless) {
 }
 
 }  // namespace
-}  // namespace stratadb
+}  // namespace lsm
